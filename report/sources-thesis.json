@@ -33,12 +33,13 @@
    "file": "src/thesis/chapters/01-introduction.tex",
    "line": 91,
    "star": true,
-   "sentence": "Of the two dominant losses, solid angle and attenuation in the patient, only solid angle is a design choice rather than a fixed cost of imaging a human, coverage ranging from the order of \\qty{20}{\\percent} in a conventional ring to as much as \\qty{80}{\\percent} in long axial field-of-view scanners \\cite{Vandenberghe2020}\\claim*{Vandenberghe2020/8338ba,Vandenberghe2020/7f38d9}.",
+   "sentence": "Of the two dominant losses, solid angle and attenuation in the patient, only solid angle is a design choice rather than a fixed cost of imaging a human, coverage ranging from the order of \\qty{20}{\\percent} in a conventional ring \\needcite{a text source for the 20\\% solid-angle coverage of a conventional ring} to as much as \\qty{80}{\\percent} in long axial field-of-view scanners \\cite{Vandenberghe2020}\\claim*{Vandenberghe2020/8338ba,Vandenberghe2020/7f38d9}.",
    "refs": [
     "Vandenberghe2020/8338ba",
     "Vandenberghe2020/7f38d9"
    ],
    "said": [
+    20.0,
     20.0,
     80.0
    ]
@@ -47,7 +48,7 @@
    "file": "src/thesis/chapters/02-literature-review.tex",
    "line": 14,
    "star": true,
-   "sentence": "\\paragraph{Origins} Positrons were discovered in 1932 by Carl Anderson, who observed the tracks of seemingly positively-charged electrons in a cloud chamber and interpreted them as the electron's antimatter counterpart \\cite{Anderson1933}\\claim*{Anderson1933/9b56e8}.",
+   "sentence": "\\paragraph{Origins} Positrons were discovered in 1932 by Carl Anderson, who observed the tracks of seemingly positively-charged electrons in a cloud chamber and interpreted them as a particle carrying a positive charge and a mass of the order of the electron's \\cite{Anderson1933}\\claim*{Anderson1933/9b56e8}.",
    "refs": [
     "Anderson1933/9b56e8"
    ],
@@ -110,7 +111,7 @@
    "file": "src/thesis/chapters/02-literature-review.tex",
    "line": 27,
    "star": true,
-   "sentence": "By the late 1960s Brownell and the group at Massachusetts General Hospital had developed a so-called ``hybrid scanner'' comprised of two stationary planar 2D arrays of detectors, and by the early 1970s the group had developed a device of similar architecture known as the ``multi-crystal positron camera'', which had a field of view of $\\cm{27}\\times\\cm{30}$ \\cite{Burnham1972}\\claim*{Burnham1972/026348,Burnham1972/5b5093}.",
+   "sentence": "By the late 1960s Brownell and the group at Massachusetts General Hospital had developed a so-called ``hybrid scanner'' comprised of two stationary planar 2D arrays of detectors \\needcite{the MGH hybrid scanner of the late 1960s and its two planar detector arrays}, and by the early 1970s the group had developed a device of similar architecture known as the ``multi-crystal positron camera'', which had a field of view of $\\cm{27}\\times\\cm{30}$ \\cite{Burnham1972}\\claim*{Burnham1972/026348,Burnham1972/5b5093}.",
    "refs": [
     "Burnham1972/026348",
     "Burnham1972/5b5093"
@@ -118,6 +119,7 @@
    "said": [
     1960.0,
     2.0,
+    1960.0,
     1970.0,
     27.0,
     30.0
@@ -138,12 +140,13 @@
    "file": "src/thesis/chapters/02-literature-review.tex",
    "line": 34,
    "star": true,
-   "sentence": "The synthesis of \\textsuperscript{18}F-fluorodeoxyglucose (FDG) in 1976 removed that constraint \\cite{Ido1978}\\claim*{Ido1978/dbe5a1}.",
+   "sentence": "The synthesis of \\textsuperscript{18}F-fluorodeoxyglucose (FDG) in 1976 \\needcite{the first synthesis of FDG in 1976} removed that constraint \\cite{Ido1978}\\claim*{Ido1978/dbe5a1}.",
    "refs": [
     "Ido1978/dbe5a1"
    ],
    "said": [
     18.0,
+    1976.0,
     1976.0
    ]
   },
@@ -177,21 +180,20 @@
    "file": "src/thesis/chapters/02-literature-review.tex",
    "line": 49,
    "star": true,
-   "sentence": "Lutetium oxyorthosilicate (LSO) in the late 1980s, and lutetium--yttrium oxyorthosilicate (LYSO) by the early 2000s, delivered the faster decay times that TOF-PET demanded without the density and photofraction drawbacks of predecessor scintillators, effectively reviving the technique and gaining popularity over BGO in spite of their slightly higher price \\cite{Moses2007}\\claim*{Moses2007/a66733,Moses2007/42cbcd}.",
+   "sentence": "Lutetium oxyorthosilicate (LSO), discovered in 1991, and chemically similar scintillators such as lutetium--yttrium oxyorthosilicate (LYSO) delivered the faster decay times that TOF-PET demanded without the density and photofraction drawbacks of predecessor scintillators, effectively reviving the technique \\cite{Moses2007}\\claim*{Moses2007/a66733,Moses2007/42cbcd}, and gained popularity over BGO in spite of their slightly higher price \\needcite{LSO and LYSO overtaking BGO in clinical PET despite a higher price}.",
    "refs": [
     "Moses2007/a66733",
     "Moses2007/42cbcd"
    ],
    "said": [
-    1980.0,
-    2000.0
+    1991.0
    ]
   },
   {
    "file": "src/thesis/chapters/02-literature-review.tex",
    "line": 51,
    "star": true,
-   "sentence": "Most recently, long axial field-of-view systems such as the uEXPLORER and the Biograph Quadra have raised sensitivity by an order of magnitude by extending the axial length of the scanner to cover the whole body \\cite{Vandenberghe2020, SLHD2021}\\claim*{Vandenberghe2020/1641db,SLHD2021/44acb4}.",
+   "sentence": "Most recently, long axial field-of-view systems such as the uEXPLORER and the Biograph Quadra have raised sensitivity by an order of magnitude by extending the axial length of the scanner to cover the whole body (uEXPLORER) or the patient from head to upper thighs (Biograph Quadra) \\cite{Vandenberghe2020, SLHD2021}\\claim*{Vandenberghe2020/1641db,SLHD2021/44acb4}.",
    "refs": [
     "Vandenberghe2020/1641db",
     "SLHD2021/44acb4"
@@ -615,5 +617,6 @@
    ]
   }
  ],
- "problems": []
+ "problems": [],
+ "aliases": {}
 }

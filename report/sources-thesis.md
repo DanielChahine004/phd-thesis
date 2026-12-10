@@ -14,12 +14,12 @@
 - [`Carney2006/ce68d7`](https://danielchahine004.github.io/paperstore/#/Carney2006/ce68d7), p. 3, unchecked: "A bilinear fit to the data is made defining a break point BP corresponding to the HU value at which the lines intersect"
 - [`Carney2006/85b1a2`](https://danielchahine004.github.io/paperstore/#/Carney2006/85b1a2), p. 3, unchecked: "For the air and soft tissue values the line is uniquely defined as it passes through the air"
 
-**src/thesis/chapters/01-introduction.tex:91** (`\claim*`) Of the two dominant losses, solid angle and attenuation in the patient, only solid angle is a design choice rather than a fixed cost of imaging a human, coverage ranging from the order of \qty{20}{\percent} in a conventional ring to as much as \qty{80}{\percent} in long axial field-of-view scanners \cite{Vandenberghe2020}\claim*{Vandenberghe2020/8338ba,Vandenberghe2020/7f38d9}.
+**src/thesis/chapters/01-introduction.tex:91** (`\claim*`) Of the two dominant losses, solid angle and attenuation in the patient, only solid angle is a design choice rather than a fixed cost of imaging a human, coverage ranging from the order of \qty{20}{\percent} in a conventional ring \needcite{a text source for the 20\% solid-angle coverage of a conventional ring} to as much as \qty{80}{\percent} in long axial field-of-view scanners \cite{Vandenberghe2020}\claim*{Vandenberghe2020/8338ba,Vandenberghe2020/7f38d9}.
 
 - [`Vandenberghe2020/8338ba`](https://danielchahine004.github.io/paperstore/#/Vandenberghe2020/8338ba), p. 7, unchecked: "The first condition is an intrinsic effect which cannot be avoided."
 - [`Vandenberghe2020/7f38d9`](https://danielchahine004.github.io/paperstore/#/Vandenberghe2020/7f38d9), p. 9, unchecked: "At a length of 1 m, already 80% of the solid angle is covered"
 
-**src/thesis/chapters/02-literature-review.tex:14** (`\claim*`) \paragraph{Origins} Positrons were discovered in 1932 by Carl Anderson, who observed the tracks of seemingly positively-charged electrons in a cloud chamber and interpreted them as the electron's antimatter counterpart \cite{Anderson1933}\claim*{Anderson1933/9b56e8}.
+**src/thesis/chapters/02-literature-review.tex:14** (`\claim*`) \paragraph{Origins} Positrons were discovered in 1932 by Carl Anderson, who observed the tracks of seemingly positively-charged electrons in a cloud chamber and interpreted them as a particle carrying a positive charge and a mass of the order of the electron's \cite{Anderson1933}\claim*{Anderson1933/9b56e8}.
 
 - [`Anderson1933/9b56e8`](https://danielchahine004.github.io/paperstore/#/Anderson1933/9b56e8), p. 1, unchecked: "seemed to be interpretable only on the basis of the existence in this case of a particle carrying a positive charge but having a mass of the same order of magnitude as that normally possessed by a free negative electron"
 
@@ -40,7 +40,7 @@
 
 - [`Rankowitz1961/e416c7`](https://danielchahine004.github.io/paperstore/#/Rankowitz1961/e416c7), p. 1, unchecked: "stationary cimular array of 32 saintillation dettaJcturs"
 
-**src/thesis/chapters/02-literature-review.tex:27** (`\claim*`) By the late 1960s Brownell and the group at Massachusetts General Hospital had developed a so-called ``hybrid scanner'' comprised of two stationary planar 2D arrays of detectors, and by the early 1970s the group had developed a device of similar architecture known as the ``multi-crystal positron camera'', which had a field of view of $\cm{27}\times\cm{30}$ \cite{Burnham1972}\claim*{Burnham1972/026348,Burnham1972/5b5093}.
+**src/thesis/chapters/02-literature-review.tex:27** (`\claim*`) By the late 1960s Brownell and the group at Massachusetts General Hospital had developed a so-called ``hybrid scanner'' comprised of two stationary planar 2D arrays of detectors \needcite{the MGH hybrid scanner of the late 1960s and its two planar detector arrays}, and by the early 1970s the group had developed a device of similar architecture known as the ``multi-crystal positron camera'', which had a field of view of $\cm{27}\times\cm{30}$ \cite{Burnham1972}\claim*{Burnham1972/026348,Burnham1972/5b5093}.
 
 - [`Burnham1972/026348`](https://danielchahine004.github.io/paperstore/#/Burnham1972/026348), p. 1, unchecked: "Each of the camera's two identical detectors consist of a planar array of 127 small NaI(Tl) crystals"
 - [`Burnham1972/5b5093`](https://danielchahine004.github.io/paperstore/#/Burnham1972/5b5093), p. 1, unchecked: "The sensitive field area is 27 cm x 30 cm"
@@ -50,7 +50,7 @@
 - [`Phelps1975/514189`](https://danielchahine004.github.io/paperstore/#/Phelps1975/514189), p. 8, unchecked: "employs fast Fourier transforms in the back projection of filtered projections at each discrete angle"
 - [`Phelps1975/158f7c`](https://danielchahine004.github.io/paperstore/#/Phelps1975/158f7c), p. 1, unchecked: "Many of the improvements in x-ray transmission imaging demonstrated by EM! are also possible in the field of radionuclide emission imaging"
 
-**src/thesis/chapters/02-literature-review.tex:34** (`\claim*`) The synthesis of \textsuperscript{18}F-fluorodeoxyglucose (FDG) in 1976 removed that constraint \cite{Ido1978}\claim*{Ido1978/dbe5a1}.
+**src/thesis/chapters/02-literature-review.tex:34** (`\claim*`) The synthesis of \textsuperscript{18}F-fluorodeoxyglucose (FDG) in 1976 \needcite{the first synthesis of FDG in 1976} removed that constraint \cite{Ido1978}\claim*{Ido1978/dbe5a1}.
 
 - [`Ido1978/dbe5a1`](https://danielchahine004.github.io/paperstore/#/Ido1978/dbe5a1), p. 1, unchecked: "A convenient method for the synthesis of 18F-2-deoxy-2-fluoro-D-glucose"
 
@@ -63,12 +63,12 @@
 - [`Moses2007/37c442`](https://danielchahine004.github.io/paperstore/#/Moses2007/37c442), p. 1, unchecked: "These cameras achieved timing resolution of 500 ps and demonstrated the anticipated improvement in statistical noise"
 - [`Moses2007/97543d`](https://danielchahine004.github.io/paperstore/#/Moses2007/97543d), p. 1, unchecked: "Both have worse spatial resolution and detection efficiency than BGO."
 
-**src/thesis/chapters/02-literature-review.tex:49** (`\claim*`) Lutetium oxyorthosilicate (LSO) in the late 1980s, and lutetium--yttrium oxyorthosilicate (LYSO) by the early 2000s, delivered the faster decay times that TOF-PET demanded without the density and photofraction drawbacks of predecessor scintillators, effectively reviving the technique and gaining popularity over BGO in spite of their slightly higher price \cite{Moses2007}\claim*{Moses2007/a66733,Moses2007/42cbcd}.
+**src/thesis/chapters/02-literature-review.tex:49** (`\claim*`) Lutetium oxyorthosilicate (LSO), discovered in 1991, and chemically similar scintillators such as lutetium--yttrium oxyorthosilicate (LYSO) delivered the faster decay times that TOF-PET demanded without the density and photofraction drawbacks of predecessor scintillators, effectively reviving the technique \cite{Moses2007}\claim*{Moses2007/a66733,Moses2007/42cbcd}, and gained popularity over BGO in spite of their slightly higher price \needcite{LSO and LYSO overtaking BGO in clinical PET despite a higher price}.
 
 - [`Moses2007/a66733`](https://danielchahine004.github.io/paperstore/#/Moses2007/a66733), p. 2, unchecked: "It has a very similar attenuation length to BGO but a considerably faster decay time"
 - [`Moses2007/42cbcd`](https://danielchahine004.github.io/paperstore/#/Moses2007/42cbcd), p. 2, unchecked: "The key advance that enabled modern TOF PET was the development of new scintillator materials."
 
-**src/thesis/chapters/02-literature-review.tex:51** (`\claim*`) Most recently, long axial field-of-view systems such as the uEXPLORER and the Biograph Quadra have raised sensitivity by an order of magnitude by extending the axial length of the scanner to cover the whole body \cite{Vandenberghe2020, SLHD2021}\claim*{Vandenberghe2020/1641db,SLHD2021/44acb4}.
+**src/thesis/chapters/02-literature-review.tex:51** (`\claim*`) Most recently, long axial field-of-view systems such as the uEXPLORER and the Biograph Quadra have raised sensitivity by an order of magnitude by extending the axial length of the scanner to cover the whole body (uEXPLORER) or the patient from head to upper thighs (Biograph Quadra) \cite{Vandenberghe2020, SLHD2021}\claim*{Vandenberghe2020/1641db,SLHD2021/44acb4}.
 
 - [`Vandenberghe2020/1641db`](https://danielchahine004.github.io/paperstore/#/Vandenberghe2020/1641db), p. 1, unchecked: "But for long objects (like body scans), it increases quadratically with scanner length and factors of 10–40"
 - [`SLHD2021/44acb4`](https://danielchahine004.github.io/paperstore/#/SLHD2021/44acb4), p. 2, unchecked: "The PET component scanner is 106 centimetres in length and is able to scan a patient from the top of the head to the upper thighs simultaneously"
